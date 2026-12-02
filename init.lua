@@ -604,6 +604,7 @@ require('lazy').setup({
         gopls = {},
         -- pyright = {},
         rust_analyzer = {},
+        clangd = {},
         --
         -- Some languages (like typescript) have entire language plugins that can be useful:
         --    https://github.com/pmizio/typescript-tools.nvim
@@ -615,6 +616,8 @@ require('lazy').setup({
         docker_language_server = {},
         docker_compose_language_service = {},
         yamlls = {},
+        gradle_ls = {},
+        -- kotlin_lsp = {},
 
         stylua = {}, -- Used to format Lua code
 
